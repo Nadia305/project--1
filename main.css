@@ -1,0 +1,22 @@
+*{margin:0;
+padding:0;
+box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    margin: 20px;
+    font-size: 40px;
+    color: #333;
+
+}
+
+.Secound {
+    display: inline-block;
+   width: 23%;
+    font-size: 20px;
+   text-align: center;
+   padding: 7px;
+   margin-right: 10px;
+
+}
